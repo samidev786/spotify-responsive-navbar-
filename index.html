@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <!-- fonts  -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Satisfy&display=swap" rel="stylesheet">
+    <!-- favicon  -->
+     <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Spotify_icon.svg/1982px-Spotify_icon.svg.png" type="image/x-icon">
+    <!-- local css file  -->
+    <link rel="stylesheet" href="style.css">
+    <!-- font awesome 5  -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- bootstrap 5  -->
+       <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+<!-- navbar  -->
+ <nav class="navbar navbar-expand-lg navbar-dark bg-body-dark text-white">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img class="navLogo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Spotify_icon.svg/1982px-Spotify_icon.svg.png" alt=""></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+         <a class="navbar-brand" href="#"><img class="navLogo" src="https://cdn-icons-png.freepik.com/256/13705/13705329.png?semt=ais_white_label" alt=""></a>
+     <input type="text" id="navSearch">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="btnS btn bg-white text-dark fw-bold" aria-current="page" href="#" >Get Registered</a>
+        </li>
+        <li class="nav-item">
+          <a class="btnS btni btn " href="#"><i class="fa-solid fa-download"></i> Install Apps</a>
+        </li>
+        <li class="nav-item">
+          <a class="btn btni " href="#"><i class="fa-solid fa-bell"></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="btn btni " href="#"><i class="fa-solid fa-people-group"></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="btn btn fw-bold bg-white text-dark" style="border-radius: 100%;" href="#">S</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<h1 class="text-center text-white fw-bold fs-1 mt-5 pt-5">Spotify Responsive Navbar</h1>
+
+<!-- <section class="main">
+    <header class="text-center mt-5 pt-5">
+      <h1>Listen to your favourite songs</h1>
+    <h1>Anytime, Anywhere</h1>
+    </header>
+    <div class="container  mt-5 pt-5">
+      <div class="row px-3 pt-4">
+        <div class="col col-xl-2 col-lg-2 col-md-3 col-sm-4 col-6 p-2 mb-3">
+          <div class="card bg-dark">
+             <img src="https://i.scdn.co/image/ab67616d0000b2730a47bbe7141fdfe0eb2cdba7" alt="">
+          </div>
+          <p class="">This song is dedicated to my SAHIBA </p>
+        </div>
+         <div class="col col-xl-2 col-lg-2 col-md-3 col-sm-4 col-6 p-2 mb-3">
+          <div class="card bg-dark">
+             <img src="https://i.scdn.co/image/ab67616d0000b2730a47bbe7141fdfe0eb2cdba7" alt="">
+          </div>
+          <p class="">This song is dedicated to my SAHIBA </p>
+        </div>
+         <div class="col col-xl-2 col-lg-2 col-md-3 col-sm-4 col-6 p-2 mb-3">
+          <div class="card bg-dark">
+             <img src="https://i.scdn.co/image/ab67616d0000b2730a47bbe7141fdfe0eb2cdba7" alt="">
+          </div>
+          <p class="">This song is dedicated to my SAHIBA </p>
+        </div>
+         <div class="col col-xl-2 col-lg-2 col-md-3 col-sm-4 col-6 p-2 mb-3">
+          <div class="card bg-dark">
+             <img src="https://i.scdn.co/image/ab67616d0000b2730a47bbe7141fdfe0eb2cdba7" alt="">
+          </div>
+          <p class="">This song is dedicated to my SAHIBA </p>
+        </div>
+         <div class="col col-xl-2 col-lg-2 col-md-3 col-sm-4 col-6 p-2 mb-3">
+          <div class="card bg-dark">
+             <img src="https://i.scdn.co/image/ab67616d0000b2730a47bbe7141fdfe0eb2cdba7" alt="">
+          </div>
+          <p class="">This song is dedicated to my SAHIBA </p>
+        </div>
+         <div class="col col-xl-2 col-lg-2 col-md-3 col-sm-4 col-6 p-2 mb-3">
+          <div class="card bg-dark">
+             <img src="https://i.scdn.co/image/ab67616d0000b2730a47bbe7141fdfe0eb2cdba7" alt="">
+          </div>
+          <p class="">This song is dedicated to my SAHIBA </p>
+        </div>
+          <div class="col col-xl-2 col-lg-2 col-md-3 col-sm-4 col-6 p-2 mb-3">
+          <div class="card bg-dark">
+             <img src="https://i.scdn.co/image/ab67616d0000b2730a47bbe7141fdfe0eb2cdba7" alt="">
+          </div>
+          <p class="">This song is dedicated to my SAHIBA </p>
+        </div>
+         <div class="col col-xl-2 col-lg-2 col-md-3 col-sm-4 col-6 p-2 mb-3">
+          <div class="card bg-dark">
+             <img src="https://i.scdn.co/image/ab67616d0000b2730a47bbe7141fdfe0eb2cdba7" alt="">
+          </div>
+          <p class="">This song is dedicated to my SAHIBA </p>
+        </div>
+         <div class="col col-xl-2 col-lg-2 col-md-3 col-sm-4 col-6 p-2 mb-3">
+          <div class="card bg-dark">
+             <img src="https://i.scdn.co/image/ab67616d0000b2730a47bbe7141fdfe0eb2cdba7" alt="">
+          </div>
+          <p class="">This song is dedicated to my SAHIBA </p>
+        </div>
+         <div class="col col-xl-2 col-lg-2 col-md-3 col-sm-4 col-6 p-2 mb-3">
+          <div class="card bg-dark">
+             <img src="https://i.scdn.co/image/ab67616d0000b2730a47bbe7141fdfe0eb2cdba7" alt="">
+          </div>
+          <p class="">This song is dedicated to my SAHIBA </p>
+        </div>
+         <div class="col col-xl-2 col-lg-2 col-md-3 col-sm-4 col-6 p-2 mb-3">
+          <div class="card bg-dark">
+             <img src="https://i.scdn.co/image/ab67616d0000b2730a47bbe7141fdfe0eb2cdba7" alt="">
+          </div>
+          <p class="">This song is dedicated to my SAHIBA </p>
+        </div>
+         <div class="col col-xl-2 col-lg-2 col-md-3 col-sm-4 col-6 p-2 mb-3">
+          <div class="card bg-dark">
+             <img src="https://i.scdn.co/image/ab67616d0000b2730a47bbe7141fdfe0eb2cdba7" alt="">
+          </div>
+          <p class="">This song is dedicated to my SAHIBA </p>
+        </div>
+        
+        
+        
+      </div>
+    </div>
+</section> -->
+
+
+
+
+<!-- bootstrap -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

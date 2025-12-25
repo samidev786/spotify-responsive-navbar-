@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    max-height: 100vh !important;
+    background: #000 !important;
+}
+nav{
+    background-color: #000 !important;
+}
+.navLogo{
+    width: 2.5rem;
+    height: 2.5rem;
+}
+nav a{
+    color: #fff !important;
+}
+#navSearch{
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    padding-left: 2.5rem;
+    width: 20rem;
+    border-radius: 1.5rem;
+    border: none;
+    outline: none;
+    background-image: url("https://i.pinimg.com/564x/32/46/4f/32464f1e5899deb451c029168bb595db.jpg");
+    background-size: 1.5rem;
+    background-repeat: no-repeat;
+    background-position: 0.5rem;
+}
+nav .btnS{
+    padding:0.3rem 1.1rem ;
+    font-size: 0.9rem;
+    border-radius: 1rem !important;
+}
+nav .btn i{
+    font-size: 1.2rem;
+}
+nav .btni{
+    padding: 0.3rem;
+}
+nav .btn{
+    margin: 0.3rem;
+}
+.main header h1{
+    background-image: linear-gradient(45deg, #23ca10) !important;
+    background-clip: text;
+    color: transparent;
+    font-size: 4.2rem !important;
+    font-family: "Satisfy", cursive;
+}
+.main .col .card img{
+width: 100%;
+height: auto;
+}
+.main .row{
+    /* box-shadow: 0px 0px 10px #fff; */
+    border-radius: 0.5rem;
+}
+.main .col{
+    transition: 0.3s ease;
+}
+.main .col:hover{
+transform: translateY(-10px);
+}
+.main .col p{
+    color: rgb(217, 217, 217);
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-top: 0.7rem;
+}
